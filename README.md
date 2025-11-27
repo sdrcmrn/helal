@@ -1,0 +1,2 @@
+# helal
+muslunlar dunyada kazancak
